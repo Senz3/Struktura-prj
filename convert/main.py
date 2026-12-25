@@ -1,8 +1,8 @@
-from .import utils as ut
+import convert.utils as ut
 from pathlib import Path
 
 import logging
-from .logger_setup import setup_logging
+from convert.logger_setup import setup_logging
 
 BASE_DIR=Path(__file__).parent.parent
 CONFIG_PATH = BASE_DIR / "config.json"
