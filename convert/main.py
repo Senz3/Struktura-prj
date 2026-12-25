@@ -4,7 +4,7 @@ from pathlib import Path
 import logging
 from .logger_setup import setup_logging
 
-BASE_DIR=Path(__file__).parent
+BASE_DIR=Path(__file__).parent.parent
 CONFIG_PATH = BASE_DIR / "config.json"
 LOG_PATH = BASE_DIR / "log.txt"
 
